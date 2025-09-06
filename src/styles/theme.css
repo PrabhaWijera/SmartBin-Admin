@@ -1,0 +1,9 @@
+body {
+  background-color: #f0f2f5;
+}
+h2, h3 {
+  color: #2E7D32; /* eco green */
+}
+.navbar-brand {
+  font-family: 'Segoe UI', sans-serif;
+}
